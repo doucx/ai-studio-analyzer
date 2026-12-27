@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Personal cognitive and interaction auditor based on Google AI Studio"
 readme = "README.md"
 requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
 dependencies = [
     "fastapi>=0.115.0",
     "uvicorn>=0.32.0",
